@@ -9,8 +9,6 @@
 #include <Preferences.h>       // Non-volatile storage (NVS) for settings
 #include <functional>          // For std::function if needed
 
-#include <functional> // For std::function if needed
-
 // --- 핀 할당: 하드웨어 연결에 사용되는 ESP32 핀 번호 정의 ---
 #define POWER_PWM_PIN 32
 #define THROTTLE_PWM_PIN 33
@@ -115,7 +113,6 @@ enum EngineState
 };
 EngineState engineState = IDLE;   // 현재 엔진 상태
 unsigned long stateStartTime = 0; // 상태 진입 시각(ms)
-unsigned long stateStartTime = 0;
 
 // --- 제어 변수: PWM, 스위치, 수동 제어 플래그 등 ---
 int starterPWM = 1000;          // 스타터 PWM (us)
