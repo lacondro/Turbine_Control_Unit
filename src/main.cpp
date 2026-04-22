@@ -14,7 +14,7 @@
 #define THROTTLE_PWM_PIN 33
 #define PUMP_RPM_PIN 34
 
-#define TURBINE_RPM_PIN 35
+#define TURBINE_RPM_PIN 21
 #define BATTERY_VOLT_PIN 36 // 3셀 배터리 전압 측정용 아날로그 핀
 #define PUMP_PWM_PIN 25
 #define STARTER_PWM_PIN 26
